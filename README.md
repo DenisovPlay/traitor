@@ -58,4 +58,4 @@ If the machine you're attempting privesc on cannot reach GitHub to download the 
 - 20/06/21: [Console 58](https://console.substack.com/p/console-58) - Awesome newsletter featuring tools and beta releases for developers.
 - 28/04/21: [Intigriti Bug Bytes #120](https://blog.intigriti.com/2021/04/28/bug-bytes-120-macos-pwned-homebrew-rce-the-worlds-shortest-backdoor/) - Recommended tools
 - 09/03/21: [Hacker News thread](https://news.ycombinator.com/item?id=26224719)
-CONFLICT_LINE: branch1 change 1
+CONFLICT_LINE: branch1 change 2
